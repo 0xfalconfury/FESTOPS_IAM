@@ -1,0 +1,32 @@
+export interface FestRecord {
+  id: string;
+  slug: string;
+  name: string;
+  category: string;
+  venue: string;
+  city: string;
+  startDate: string;
+  endDate: string;
+  expectedAttendance: number;
+  estimatedBudgetCents: number;
+  allocatedBudgetCents: number;
+  feesStageStatus: 'PENDING_FEES_REVIEW' | 'FEES_APPROVED' | 'REVISION_REQUESTED';
+  feesFeedback: string | null;
+  feesReviewedBy: string | null;
+  feesReviewedAt: string | null;
+  feesReviewerName: string | null;
+  budgetStatus: 'PENDING' | 'APPROVED' | 'REVISION_REQUIRED' | 'REJECTED';
+  budgetFeedback: string | null;
+  status: 'DRAFT' | 'PLANNING' | 'ACTIVE' | 'COMPLETED' | 'ARCHIVED';
+  coverImageUrl: string | null;
+  description: string;
+  createdBy: string | null;
+  approvedBy: string | null;
+  deletedAt: string | null;
+  deletedBy: string | null;
+  deletedByName: string | null;
+  creatorName: string;
+  approverName: string | null;
+  createdAt: string;
+  updatedAt: string;
+}

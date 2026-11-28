@@ -1,0 +1,6 @@
+{
+  "name": "FestOps IAM",
+  "description": "Enterprise Fest Organizing Management System with PostgreSQL RBAC, Admin Authentication, and Token Rotation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
